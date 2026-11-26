@@ -1,0 +1,126 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": ["LocalBusiness", "{{BRANCHEN_UNTERTYP}}"],
+      "@id": "https://{{DOMAIN}}/#business",
+      "name": "{{UNTERNEHMENSNAME}}",
+      "alternateName": "{{ALTERNATIVNAME_MIT_STADT}}",
+      "url": "https://{{DOMAIN}}/",
+      "logo": "https://{{DOMAIN}}/images/{{LOGO_DATEI}}",
+      "image": "https://{{DOMAIN}}/images/{{HERO_BILD_DATEI}}",
+      "telephone": "{{TELEFON_E164}}",
+      "priceRange": "{{PREISSPANNE_Z_B_EURO_EURO}}",
+      "currenciesAccepted": "EUR",
+      "paymentAccepted": "Cash, Credit Card, Debit Card, Girocard, Apple Pay, Google Pay",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "{{STRASSE_UND_HAUSNUMMER}}",
+        "addressLocality": "{{STADT}}",
+        "postalCode": "{{PLZ}}",
+        "addressRegion": "{{BUNDESLAND}}",
+        "addressCountry": "DE"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": 0.0,
+        "longitude": 0.0
+      },
+      "areaServed": [
+        { "@type": "City", "name": "{{STADT}}" },
+        { "@type": "City", "name": "{{NACHBARORT_1}}" },
+        { "@type": "City", "name": "{{NACHBARORT_2}}" },
+        { "@type": "AdministrativeArea", "name": "{{LANDKREIS}}" }
+      ],
+      "hasMap": "{{GOOGLE_MAPS_URL}}",
+      "sameAs": [
+        "{{GOOGLE_MAPS_URL}}"
+      ],
+      "aggregateRating": {
+        "@type": "AggregateRating",
+        "ratingValue": "{{GOOGLE_BEWERTUNG_Z_B_4.8}}",
+        "reviewCount": "{{ANZAHL_BEWERTUNGEN}}",
+        "bestRating": "5",
+        "worstRating": "1"
+      },
+      "openingHoursSpecification": [
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
+          "opens": "{{MO_FR_OEFFNET_Z_B_09:00}}",
+          "closes": "{{MO_FR_SCHLIESST_Z_B_18:00}}"
+        },
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": "Saturday",
+          "opens": "{{SA_OEFFNET_Z_B_09:00}}",
+          "closes": "{{SA_SCHLIESST_Z_B_14:00}}"
+        }
+      ],
+      "hasOfferCatalog": {
+        "@type": "OfferCatalog",
+        "name": "Leistungen & Preise",
+        "itemListElement": [
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "{{LEISTUNG_1_NAME}}",
+              "description": "{{LEISTUNG_1_BESCHREIBUNG}}"
+            },
+            "price": "{{LEISTUNG_1_PREIS_Z_B_35.00}}",
+            "priceCurrency": "EUR"
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "{{LEISTUNG_2_NAME}}",
+              "description": "{{LEISTUNG_2_BESCHREIBUNG}}"
+            },
+            "price": "{{LEISTUNG_2_PREIS_Z_B_50.00}}",
+            "priceCurrency": "EUR"
+          }
+        ]
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://{{DOMAIN}}/#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "{{FAQ_1_FRAGE_TERMIN_ODER_WALK_IN}}",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "{{FAQ_1_ANTWORT}}"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "{{FAQ_2_FRAGE_LEISTUNGEN}}",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "{{FAQ_2_ANTWORT}}"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "{{FAQ_3_FRAGE_ZAHLUNG_ODER_PARKEN}}",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "{{FAQ_3_ANTWORT}}"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "{{FAQ_4_FRAGE_STANDORT_UND_ZEITEN}}",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "{{FAQ_4_ANTWORT}}"
+          }
+        }
+      ]
+    }
+  ]
+}
